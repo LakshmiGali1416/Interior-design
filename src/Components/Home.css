@@ -1,0 +1,57 @@
+.home-container {
+  height: 100vh;
+  background-image: url('https://img.freepik.com/free-photo/3d-view-house_23-2150150827.jpg?semt=ais_hybrid&w=740&q=80'); 
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px; 
+  text-align: center;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.home-content {
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #31bf6a;
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #7a12db;
+}
+
+.home-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #00aaff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #008fcc;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

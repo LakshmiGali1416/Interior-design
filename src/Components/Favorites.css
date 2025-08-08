@@ -1,0 +1,68 @@
+.favorites-section {
+  padding: 60px 20px;
+ background: linear-gradient(135deg, #7ff7ad, #f082ab);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.favorites-section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.favorite-card {
+  background: #fff;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.favorite-card p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.favorite-card button {
+  background: #dc3545;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.favorite-card button:hover {
+  background: #c82333;
+}
+
+.clear-btn {
+  background: #6c757d;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #5a6268;
+}
+
+.empty-msg {
+  font-size: 1rem;
+  color: #777;
+  margin-top: 40px;
+}
